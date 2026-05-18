@@ -1,0 +1,30 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+
+# Build files
+build/
+.gradle/
+app/build/
+
+# Local configuration
+local.properties
+*.hprof
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Firebase - NEVER upload this
+google-services.json
+google-services (1).json
+
+# Key files - NEVER upload
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
